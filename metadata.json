@@ -1,0 +1,7 @@
+{
+  "name": "Agent Velocity",
+  "description": "A real-time AI voice agent that qualifies leads via voice conversation and automatically updates a CRM with call outcomes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
